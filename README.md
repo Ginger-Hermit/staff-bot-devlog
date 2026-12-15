@@ -4,6 +4,8 @@
 
 **A Discord bot that asks your staff "are you there?" and shows you who answered.**
 
+**[Add to Discord](https://discord.com/oauth2/authorize?client_id=1582176905531101276)**
+
 ![Discord](https://img.shields.io/badge/Discord-bot-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-free-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-reports-217346?style=for-the-badge)
@@ -44,7 +46,7 @@ flowchart LR
 
 ## Add the bot
 
-1. Invite it with **View Channels**, **Send Messages** and **Embed Links**.
+1. **[Add to Discord](https://discord.com/oauth2/authorize?client_id=1582176905531101276)** and pick your server. It comes with its own role and the permissions it needs.
 2. In the Discord developer page, turn on **Server Members Intent** (needed to show who missed).
 3. To ping a role, turn on "Allow anyone to @mention this role", or give the bot **Mention everyone**.
 
