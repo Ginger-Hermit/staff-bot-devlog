@@ -24,7 +24,7 @@ The code is not public. Claude, an AI, wrote it; I gave the ideas and tested it.
 - Pings roles or individual people, and can leave people out
 - Your own message on the check
 - Repeats weekly or monthly, in your time zone
-- Results sent to you by DM (can be turned off)
+- Results sent to you by DM (off until you turn it on)
 - Monthly Excel report in a log channel
 - You choose who can see who's active
 - Free to run on Cloudflare
@@ -75,7 +75,7 @@ flowchart LR
 | **Time zone** | One for the whole server |
 | **Send results after** | 1 to 144 hours (48 unless you change it) |
 | **Who can see the list** | Everyone, managers only, or people you choose |
-| **Results DM** | On or off |
+| **Results DM** | Off by default. Press the button to turn it on |
 | **Log channel** | Where records and the Excel report go |
 
 Use **Preview** to see what staff will get, without pinging anyone.
