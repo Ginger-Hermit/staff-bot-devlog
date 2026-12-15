@@ -30,14 +30,41 @@ Server settings, application answers with the applicant's Discord ID, and who cl
 - Check times are on the hour.
 - Monthly checks: 1st, 8th, 15th, 22nd or 28th.
 
-## Timeline (15 December 2026)
+## 🕒 Timeline
 
-- **1:02 pm:** project started
-- **1:06–1:13:** staff applications and staff role
-- **1:20–1:26:** guide, test mode, welcome card
-- **1:33–1:34:** activity checks and log channel
-- **1:54:** moved to free Cloudflare hosting
-- **2:09:** tidier menus, schedule dropdowns, abuse protections
-- **After 2:09:** new welcome card, 30-day auto-delete, delete-all button, `/my-data`
+**Tuesday, 15 December 2026** · about **1 hour 20 minutes** so far
 
-**Time so far:** about 1 hour 20 minutes.
+<details>
+<summary><b>🚀 1:00 pm – The basics</b></summary>
+
+| Time | What happened |
+| --- | --- |
+| 1:02 pm | Project started |
+| 1:06 pm | Staff application form and review buttons |
+| 1:13 pm | Accepted applicants get a staff role |
+
+</details>
+
+<details>
+<summary><b>🧪 1:20 pm – Setup and testing</b></summary>
+
+| Time | What happened |
+| --- | --- |
+| 1:20 pm | Start up guide |
+| 1:21 pm | Test mode |
+| 1:25 pm | Welcome card and setup panel |
+| 1:33 pm | Activity checks |
+| 1:34 pm | Log channel |
+
+</details>
+
+<details>
+<summary><b>☁️ 1:54 pm – Going online and polish</b></summary>
+
+| Time | What happened |
+| --- | --- |
+| 1:54 pm | Moved to free Cloudflare hosting |
+| 2:09 pm | Tidier menus, schedule dropdowns, abuse protections |
+| After 2:09 pm | New welcome card, 30-day auto-delete, delete-all button, `/my-data` |
+
+</details>
