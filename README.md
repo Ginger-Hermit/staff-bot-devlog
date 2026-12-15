@@ -32,39 +32,23 @@ Server settings, application answers with the applicant's Discord ID, and who cl
 
 ## 🕒 Timeline
 
-**Tuesday, 15 December 2026** · about **1 hour 20 minutes** so far
+<details open>
+<summary><b>📅 Week 1 · 14–20 December 2026</b> · about 1 hour 20 minutes so far</summary>
 
-<details>
-<summary><b>🚀 1:00 pm – The basics</b></summary>
+### Tuesday, 15 December
 
 | Time | What happened |
 | --- | --- |
-| 1:02 pm | Project started |
+| 1:02 pm | 🚀 Project started |
 | 1:06 pm | Staff application form and review buttons |
 | 1:13 pm | Accepted applicants get a staff role |
-
-</details>
-
-<details>
-<summary><b>🧪 1:20 pm – Setup and testing</b></summary>
-
-| Time | What happened |
-| --- | --- |
 | 1:20 pm | Start up guide |
-| 1:21 pm | Test mode |
+| 1:21 pm | 🧪 Test mode |
 | 1:25 pm | Welcome card and setup panel |
 | 1:33 pm | Activity checks |
 | 1:34 pm | Log channel |
-
-</details>
-
-<details>
-<summary><b>☁️ 1:54 pm – Going online and polish</b></summary>
-
-| Time | What happened |
-| --- | --- |
-| 1:54 pm | Moved to free Cloudflare hosting |
+| 1:54 pm | ☁️ Moved to free Cloudflare hosting |
 | 2:09 pm | Tidier menus, schedule dropdowns, abuse protections |
-| After 2:09 pm | New welcome card, 30-day auto-delete, delete-all button, `/my-data` |
+| Later | New welcome card, 30-day auto-delete, delete-all button, `/my-data` |
 
 </details>
