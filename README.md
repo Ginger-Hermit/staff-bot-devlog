@@ -111,7 +111,7 @@ Anyone who can see the log channel can open the file.
 ## Your data
 
 - **Saved:** your server's setup, and who pressed **I'm active**.
-- **How long:** with the Excel report on, check-ins and their times are kept for 12 months.
+- **How long:** with the Excel report on, check-ins and their times are kept for up to 2 months (less on very large servers, oldest go first).
 - **See yours:** type `/my-data`.
 - **Delete everything:** `/setup`, then **Settings**, then **Delete all data** (managers only).
 
