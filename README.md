@@ -142,5 +142,6 @@ Anyone who can see the log channel can open the file.
 | 1:54 pm | Moved to free Cloudflare hosting |
 | 2:09 pm | Tidier menus, schedule dropdowns, abuse protections |
 | Later | New welcome card, 30-day auto-delete, delete-all button, `/my-data` |
+| Later | Break testing in batches (schedule input, Excel report, Discord buttons, check flow, data deletion): fixed corrupt save files, odd characters in names breaking the Excel file, and lost results when Discord hiccups |
 
 </details>
